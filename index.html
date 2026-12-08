@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Nexum — Unified Creative Intelligence</title>
+<title>The Nexum — V66 Experience</title>
 <style>
+[hidden]{display:none!important}
+
 :root{--bg:#080914;--panel:#111426;--panel2:#171b31;--line:#303653;--text:#f2f2fb;--muted:#a8aec8;--sky:#6ECBF5;--orchid:#C252E1;--lav:#E0D9F6;--royal:#586AE2;--gold:#e6c98b;--green:#77d7b0}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 10% 0%,#25204c 0,transparent 36%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
 header{position:sticky;top:0;z-index:10;background:#090b18ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:11px 15px;display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-weight:850;letter-spacing:.14em;color:var(--lav)}.brand span{color:var(--sky)}.topright{display:flex;gap:8px;align-items:center}.status{font-size:10px;color:var(--gold);border:1px solid #806a3f;border-radius:99px;padding:4px 8px}
@@ -60,11 +62,16 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <main>
 <div class="hero"><div class="eyebrow">NEXUM · UNIFIED CREATIVE INTELLIGENCE</div><h1>Nexum owns the intelligence. Providers supply the engines.</h1><div class="muted">Nexum controls the fashion workflows, brand rules, creative methodology and approvals. Replaceable AI providers supply model capabilities without owning the product experience.</div><div class="chips"><span class="chip">Smart Auto-Fill</span><span class="chip">Shared reference library</span><span class="chip">Product-first creative</span><span class="chip">Universal model selector</span><span class="chip">Human approval</span><span class="chip">Decision learning loop</span><span class="chip">Adaptive recommendations</span><span class="chip">Quality learning loop</span><span class="chip">Master Context Bridge</span><span class="chip">Proactive Creative Intelligence</span></div>
 <div class="chips"><span class="chip">Nexum-owned intelligence rules</span><span class="chip">Replaceable provider adapters</span><span class="chip">No provider lock-in</span></div></div>
-<nav class="tabs">
-<button class="tab active" data-tab="command">Command Centre</button><button class="tab" data-tab="context">Brand & Product Context</button><button class="tab" data-tab="image">Visual Atelier</button><button class="tab" data-tab="video">Motion Atelier</button><button class="tab" data-tab="library">Shared References</button><button class="tab" data-tab="memory">Brand Memory</button><button class="tab" data-tab="campaign-intel">Campaign Architect</button><button class="tab" data-tab="brandrules">Brand Consistency</button><button class="tab" data-tab="workflow">Creative Workflow</button>
+<nav class="tabs" aria-label="Primary workspace navigation">
+<button class="tab active" data-tab="home">Home</button>
+<button class="tab" data-tab="brand-hub">Brand Hub</button>
+<button class="tab" data-tab="campaigns">Campaigns</button>
+<button class="tab" data-tab="creative-studio">Creative Studio</button>
+<button class="tab" data-tab="asset-library">Asset Library</button>
+<button class="tab" data-tab="growth">Growth</button>
 </nav>
 
-<section class="section active" id="command">
+<section class="section active" id="command" data-workspace="home">
 <div class="panel" id="master-orchestrator" style="margin-bottom:12px;border-color:#C252E1;background:linear-gradient(135deg,#17162f,#101426 65%,#1d1630)">
 <div class="smalltitle">MASTER V51.1 · COORDINATED CREATIVE INTELLIGENCE</div>
 <div class="row" style="align-items:center;justify-content:space-between;gap:10px"><div><h2 style="margin:0 0 4px">One command. One connected intelligence flow.</h2><p class="muted" style="font-size:11px;margin:0">Coordinates context routing, Auto-Fill, next-best actions and the quality gate—without creating, approving or publishing anything on its own.</p></div><button class="primary" id="runMasterOrchestrator">Run Master Intelligence</button></div>
@@ -150,7 +157,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="panel"><h2>Creative workflow</h2><div class="card"><b style="font-size:11px">1. Define context</b><div class="note">Brand, product, facts, campaign and references.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">2. Prepare direction</b><div class="note">Clarify goal, creative route and output.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">3. Build in studios</b><div class="note">Auto-fill image or video settings.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">4. Review and approve</b><div class="note">Check fidelity before saving or publishing.</div></div></div>
 </aside></div></section>
 
-<section class="section" id="context"><div class="layout"><div class="stack">
+<section class="section" id="context" data-workspace="brand-hub"><div class="layout"><div class="stack">
 <div class="panel"><h2>Shared brand and product context</h2><div class="row"><div class="field"><label for="brand">BRAND NAME</label><input id="brand" placeholder="e.g. UmBrage"></div><div class="field"><label for="product">PRODUCT NAME</label><input id="product" placeholder="e.g. Signature jacket"></div></div>
 <div class="row" style="margin-top:9px"><div class="field"><label for="category">PRODUCT CATEGORY</label><input id="category" placeholder="e.g. Outerwear"></div><div class="field"><label for="sku">SKU / INTERNAL ID (OPTIONAL)</label><input id="sku" placeholder="Optional"></div></div>
 <div style="margin-top:9px"><label for="facts">CONFIRMED PRODUCT FACTS</label><textarea id="facts" placeholder="Only verified facts: fabric, available colours, fit, features, sizes, care instructions. Leave unknown details blank."></textarea></div>
@@ -162,7 +169,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="toolbar"><button class="primary" id="saveContext">Save shared context</button><button class="ghost" id="clearContext">Clear context</button></div><div class="note">Context is saved locally in this browser on this device. This is not cloud sync or a backend database.</div></div>
 </div><aside class="stack"><div class="panel"><h2>Context completeness</h2><div id="completeness" class="card muted" style="font-size:11px">Add a brand and product to begin.</div><div class="callout" style="margin-top:9px">The Nexum must not invent product specifications, availability, prices, materials or claims. Missing details are flagged as Needs Input.</div></div></aside></div></section>
 
-<section class="section" id="image"><div class="layout"><div class="stack">
+<section class="section" id="image" data-workspace="creative-studio"><div class="layout"><div class="stack">
 <div class="panel"><div class="smalltitle">CREATIVE STUDIO · IMAGE</div><h2>Visual Atelier</h2><div class="autofill" id="imageFillStatus">Shared context has not been applied yet.</div><div class="panel" style="margin-top:10px"><h2>Recalled Nexum knowledge</h2><div id="imageMemoryRecall" class="stack"><div class="muted">Memory recall will appear when a matching brand or product is selected.</div></div></div>
 <div class="row"><div class="field"><label for="iBrand">BRAND</label><input id="iBrand" placeholder="Auto-filled from context"></div><div class="field"><label for="iProduct">PRODUCT</label><input id="iProduct" placeholder="Auto-filled from context"></div></div>
 <div class="row" style="margin-top:9px"><div class="field"><label for="iType">IMAGE TYPE</label><select id="iType"><option>Premium studio product shot</option><option>Front / back product view</option><option>Fabric / construction close-up</option><option>Luxury campaign visual</option><option>Typography-led social graphic</option><option>3D creative environment</option><option>Product launch banner</option><option>Pinterest vertical creative</option></select></div><div class="field"><label for="iUse">PRIMARY USE</label><select id="iUse"><option>Instagram / Facebook post</option><option>Instagram story / reel cover</option><option>TikTok cover</option><option>Pinterest pin</option><option>Website / ecommerce</option><option>Paid campaign</option></select></div></div>
@@ -173,7 +180,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="card output" id="imageOutput" style="margin-top:9px">Image production brief will appear here.</div></div></div>
 <aside class="stack"><div class="panel"><h2>Shared references</h2><div id="imageRefs" class="muted" style="font-size:11px">No shared references added.</div><div class="note">Reference files are shared with Motion Atelier inside this session.</div></div><div class="panel"><h2>Image preview</h2><div class="preview"><div><div class="orb">✦</div><b>Preview stage</b><div class="note">Provider connection required for real generation.</div></div></div><div class="callout" style="margin-top:9px">No generated image is being simulated. Provider is not connected.</div></div></aside></div></section>
 
-<section class="section" id="video"><div class="layout"><div class="stack">
+<section class="section" id="video" data-workspace="creative-studio"><div class="layout"><div class="stack">
 <div class="panel"><div class="smalltitle">CREATIVE STUDIO · VIDEO</div><h2>Motion Atelier</h2><div class="autofill" id="videoFillStatus">Shared context has not been applied yet.</div><div class="panel" style="margin-top:10px"><h2>Recalled Nexum knowledge</h2><div id="videoMemoryRecall" class="stack"><div class="muted">Memory recall will appear when a matching brand or product is selected.</div></div></div>
 <div class="row"><div class="field"><label for="vBrand">BRAND</label><input id="vBrand" placeholder="Auto-filled from context"></div><div class="field"><label for="vProduct">PRODUCT</label><input id="vProduct" placeholder="Auto-filled from context"></div></div>
 <div class="row" style="margin-top:9px"><div class="field"><label for="vType">VIDEO FORMAT</label><select id="vType"><option>Short social advertisement</option><option>Product reveal</option><option>Fabric / detail showcase</option><option>Product feature sequence</option><option>Launch teaser</option><option>Brand mood film</option><option>Animated typography + product</option><option>Looping product motion</option></select></div><div class="field"><label for="vPlatform">PLATFORM</label><select id="vPlatform"><option>Instagram Reel</option><option>TikTok</option><option>Facebook Reel</option><option>YouTube Shorts</option><option>Website</option><option>Multi-platform master</option></select></div></div>
@@ -185,10 +192,10 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="panel"><h2>Storyboard starter</h2><div class="note">Create a simple scene outline based on your selected video duration.</div><div id="scenes"></div><div class="toolbar"><button id="makeScenes">Create starter storyboard</button><button class="ghost" id="addScene">Add scene</button></div></div>
 </div><aside class="stack"><div class="panel"><h2>Shared references</h2><div id="videoRefs" class="muted" style="font-size:11px">No shared references added.</div></div><div class="panel"><h2>Video preview</h2><div class="preview"><div><div class="orb">▶</div><b>Storyboard / preview stage</b><div class="note">Provider connection required for real video generation.</div></div></div><div class="callout" style="margin-top:9px">No generated video is being simulated. Provider is not connected.</div></div></aside></div></section>
 
-<section class="section" id="library"><div class="layout"><div class="stack"><div class="panel"><h2>Shared reference library</h2><div class="drop"><label for="sharedFiles" style="cursor:pointer;color:var(--lav)">＋ Add product, style, composition, colour, detail or video references</label><input id="sharedFiles" type="file" accept="image/*,video/*" multiple><div class="note">Files are available to both studios during this browser session. They are not uploaded to a server.</div></div><div id="sharedList"></div></div></div><aside class="stack"><div class="panel"><h2>Reference role guide</h2><div class="card"><b style="font-size:11px">Product identity — must preserve</b><div class="note">The actual product's visible design and details.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Style inspiration</b><div class="note">Lighting, mood, colour atmosphere and visual language.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Composition reference</b><div class="note">Framing, layout, camera angle and negative space.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Video motion reference</b><div class="note">Movement, pacing, transitions and sequence structure.</div></div><div class="callout" style="margin-top:9px">A style or motion reference must not silently change product identity. Product facts and inspiration are treated separately.</div></div></aside></div></section>
+<section class="section" id="library" data-workspace="asset-library"><div class="layout"><div class="stack"><div class="panel"><h2>Shared reference library</h2><div class="drop"><label for="sharedFiles" style="cursor:pointer;color:var(--lav)">＋ Add product, style, composition, colour, detail or video references</label><input id="sharedFiles" type="file" accept="image/*,video/*" multiple><div class="note">Files are available to both studios during this browser session. They are not uploaded to a server.</div></div><div id="sharedList"></div></div></div><aside class="stack"><div class="panel"><h2>Reference role guide</h2><div class="card"><b style="font-size:11px">Product identity — must preserve</b><div class="note">The actual product's visible design and details.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Style inspiration</b><div class="note">Lighting, mood, colour atmosphere and visual language.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Composition reference</b><div class="note">Framing, layout, camera angle and negative space.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">Video motion reference</b><div class="note">Movement, pacing, transitions and sequence structure.</div></div><div class="callout" style="margin-top:9px">A style or motion reference must not silently change product identity. Product facts and inspiration are treated separately.</div></div></aside></div></section>
 <div class="note" style="max-width:1240px;margin:0 auto 24px;padding:0 14px">Architecture principle: Nexum owns orchestration, fashion-specific policies, Smart Auto-Fill and approval workflows. Model providers are replaceable infrastructure. This prototype does not connect to a paid or external provider.</div>
 
-<section class="section" id="memory">
+<section class="section" id="memory" data-workspace="brand-hub">
 <div class="layout"><div class="stack">
 <div class="panel"><div class="smalltitle">NEXUM INTELLIGENCE · SHARED MASTER INTELLIGENCE</div><h2>Save current knowledge</h2>
 <p class="muted" style="font-size:11px">Create reusable brand, product and campaign records. Facts are stored with source labels; suggestions are never treated as confirmed facts.</p>
@@ -205,7 +212,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 </aside></div></section>
 </main>
 
-<section class="section" id="campaign-intel">
+<section class="section" id="campaign-intel" data-workspace="campaigns">
 <div class="layout"><div class="stack"><div class="panel">
 <div class="smalltitle">NEXUM INTELLIGENCE · CAMPAIGN INTELLIGENCE</div><h2>Plan campaign coverage</h2>
 <p class="muted">Build a campaign asset plan, identify missing coverage and track each campaign through its lifecycle.</p>
@@ -227,7 +234,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div id="mi-campaign-saved" class="master-list"></div>
 </div></div></div></section>
 
-<section class="section" id="brandrules">
+<section class="section" id="brandrules" data-workspace="brand-hub">
 <div class="layout"><div class="stack"><div class="panel">
 <div class="smalltitle">NEXUM INTELLIGENCE · BRAND CONSISTENCY INTELLIGENCE</div><h2>Define and audit brand rules</h2>
 <p class="muted">Save structured brand guidance and run a text-based check against a creative brief. This does not visually inspect generated images or verify logo rendering.</p>
@@ -247,7 +254,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="master-status">Audit scope: avoid-list matches, alteration language around protected product/identity elements, and missing identity/typography/logo guidance. Visual inspection remains a human review step.</div>
 </div></div></div></section>
 
-<section class="section" id="workflow">
+<section class="section" id="workflow" data-workspace="creative-studio">
 <div class="layout"><div class="stack"><div class="panel">
 <div class="smalltitle">NEXUM INTELLIGENCE · CREATIVE WORKFLOW INTELLIGENCE</div><h2>Coordinate the creative process</h2>
 <p class="muted">Create a workflow from a brief, track dependencies and save/resume progress. Final approval and publishing remain human-controlled.</p>
@@ -258,7 +265,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 </div>
 <div class="field"><label for="mi-workflow-context">WORKFLOW CONTEXT</label><textarea id="mi-workflow-context" placeholder="Brand, product, confirmed facts, campaign and reference context"></textarea></div>
 <div id="mi-workflow-stages"></div>
-<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v53-workflow-autonomy">
+<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v53-workflow-autonomy" data-v66-workspace="creative-studio" hidden>
 <div class="smalltitle">NEXUM INTELLIGENCE · CREATIVE WORKFLOW AUTONOMY</div>
 <h3 style="margin:4px 0">Prepare a dependency-aware creative plan</h3>
 <p class="muted" style="font-size:11px">Nexum turns the current brief and readiness checks into an ordered task plan. It explains blockers and safe parallel work. Nothing is marked complete, approved or published automatically.</p>
@@ -267,7 +274,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div id="v53-plan-summary" class="master-list"></div>
 <div id="v53-plan-tasks" class="master-list"></div>
 </div>
-<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v54-creative-direction">
+<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v54-creative-direction" data-v66-workspace="creative-studio" hidden>
 <div class="smalltitle">NEXUM · CAMPAIGN ASSET DELIVERY</div>
 <h3 style="margin:4px 0">Compare three distinct creative routes</h3>
 <p class="muted" style="font-size:11px">Builds three explainable creative approaches from the current brief, objective, destination and confirmed brand/product context. Choose one to prepare empty studio fields; existing work stays untouched.</p>
@@ -277,7 +284,7 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div id="v54-direction-options" class="master-list"></div>
 <div class="note">Local rules-based planning only—not live AI generation. These are creative concepts and production instructions, not finished images or videos. Verify all product claims and inspect actual outputs before approval.</div>
 </div>
-<div class="panel" style="margin:12px 0;border-color:#6ECBF5" id="v55-visual-review">
+<div class="panel" style="margin:12px 0;border-color:#6ECBF5" id="v55-visual-review" data-v66-workspace="creative-studio" hidden>
 <div class="smalltitle">NEXUM INTELLIGENCE · CREATIVE PREVIEW & VISUAL REVIEW</div>
 <h3 style="margin:4px 0">See the concept before production</h3>
 <p class="muted" style="font-size:11px">Creates local layout mockups from your selected V54 direction. If a product identity reference is attached, it can be shown inside the mockup. These are composition previews—not generated or edited product images.</p>
@@ -296,6 +303,36 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 <div class="master-status">Workflow stages are planning and tracking aids. The system does not auto-approve, publish, spend budgets or overwrite approved assets.</div>
 </div></div></div></section>
 
+<section class="section" id="growth" data-workspace="growth">
+  <div class="panel" style="border-color:#6ECBF5;background:linear-gradient(145deg,#111b31,#101020)">
+    <div class="smalltitle">THE NEXUM · GROWTH WORKSPACE</div>
+    <h2>Turn creative consistency into audience growth.</h2>
+    <p class="muted">Plan platform-native content, coordinate campaign coverage and identify what to improve next.</p>
+    <div class="master-grid" style="margin-top:12px">
+      <div class="intelcard">
+        <div class="tag">CONTENT STRATEGY</div>
+        <h3>Build a consistent publishing rhythm</h3>
+        <p>Use campaign objectives and platform coverage to shape a repeatable content plan.</p>
+      </div>
+      <div class="intelcard">
+        <div class="tag">CREATIVE LEARNING</div>
+        <h3>Improve the next creative cycle</h3>
+        <p>Use reviewed creative decisions and quality findings to guide future work.</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:12px">
+      <div class="smalltitle">ANALYTICS CONNECTION</div>
+      <h3>Live social performance data is not connected in this deployment.</h3>
+      <p class="muted">Reach, impressions, engagement and conversion metrics are not displayed as live results. Connect supported platform analytics in a future integration before relying on performance reporting.</p>
+    </div>
+    <div class="master-actions" style="margin-top:12px">
+      <button class="primary" type="button" data-goto="campaign-intel">Plan a campaign</button>
+      <button type="button" data-goto="command">Ask Nexum for next steps</button>
+    </div>
+  </div>
+</section>
+
+
 <script>
 const $=id=>document.getElementById(id);
 const contextIds=['brand','product','category','sku','facts','campaign','audience','message','palette','tone','rules'];
@@ -307,7 +344,17 @@ function loadContext(){try{const c=JSON.parse(localStorage.getItem('nexum_shared
 function updateContextUI(){const c=getContext();$('brandMetric').textContent=c.brand||'—';$('productMetric').textContent=c.product||'—';$('refMetric').textContent=sharedRefs.length;$('completeness').textContent=`Brand: ${c.brand||'Needs Input'}\nProduct: ${c.product||'Needs Input'}\nConfirmed facts: ${c.facts?'Added':'Needs Input'}\nCampaign objective: ${c.message?'Added':'Needs Input'}\nReferences: ${sharedRefs.length}`}
 contextIds.forEach(id=>$(id).addEventListener('input',()=>{updateContextUI();if(memoryRecords.length)renderCrossStudioMemory()}));
 function notify(t){const el=document.querySelector('.toast');if(el){el.style.display='block';el.textContent=t}else alert(t)}
-function switchTab(id){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='image'||id==='video')renderStudioRefs()}
+const v66WorkspaceSections={home:['command'],'brand-hub':['context','memory','brandrules'],campaigns:['campaign-intel'],'creative-studio':['image','video','workflow'], 'asset-library':['library'],growth:['growth']};
+const v66LegacyWorkspace={command:'home',context:'brand-hub',memory:'brand-hub',brandrules:'brand-hub','campaign-intel':'campaigns',image:'creative-studio',video:'creative-studio',workflow:'creative-studio',library:'asset-library'};
+function switchTab(requestedId){
+ const id=v66WorkspaceSections[requestedId]?requestedId:(v66LegacyWorkspace[requestedId]||'home');
+ const visibleSections=v66WorkspaceSections[id]||['command'];
+ document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',visibleSections.includes(s.id)));
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
+ document.querySelectorAll('[data-v66-workspace]').forEach(p=>{p.hidden=p.dataset.v66Workspace!==id;});
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(id==='creative-studio')renderStudioRefs();
+}
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));document.querySelectorAll('[data-goto]').forEach(b=>b.onclick=()=>switchTab(b.dataset.goto));
 document.querySelectorAll('[data-atelier-request]').forEach(b=>b.addEventListener('click',()=>{const request=$('request');if(request){request.value=b.dataset.atelierRequest;$('target').value='both';$('objective').value='Engagement';request.focus();}}));
 $('saveContext').onclick=()=>saveContext(true);
@@ -968,7 +1015,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
     {id:"brandrules",title:"Complete brand consistency rules",detail:"Review brand cues, typography, messaging and avoid-list.",tab:"brandrules",test:()=>["mi-brand-cues","mi-brand-type","mi-brand-message","mi-brand-avoid"].some(id=>!$(id)||!clean($(id).value)),priority:8,why:"Brand rules help keep creative outputs recognisable and consistent."},
     {id:"brief",title:"Write the creative request",detail:"Describe the asset, platform and intended outcome in Command Centre.",tab:"command",test:()=>!clean($("request")?.value),priority:9,why:"Nexum needs a clear creative request before it can prepare a direction."}
   ];
-  const actionLabel={context:"Open Brand & Product Context",library:"Open Shared References",brandrules:"Open Brand Consistency",command:"Open Command Centre", "campaign-intel":"Open Campaign Architect",workflow:"Open Creative Workflow"};
+  const actionLabel={context:"Open Brand Hub",library:"Open Asset Library",brandrules:"Open Brand Hub",command:"Open Home", "campaign-intel":"Open Campaigns",workflow:"Open Creative Studio"};
   function readContext(){
     const c=typeof getContext==="function"?getContext():{};
     return {...c,brand:clean(c.brand),product:clean(c.product),facts:clean(c.facts),audience:clean(c.audience),message:clean(c.message),campaign:clean(c.campaign)};
@@ -1367,7 +1414,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 </script>
 
 
-<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v56-generation-prep">
+<div class="panel" style="margin:12px 0;border-color:#C252E1" id="v56-generation-prep" data-v66-workspace="creative-studio" hidden>
 <div class="smalltitle">NEXUM INTELLIGENCE · REAL AI CREATIVE PREPARATION</div>
 <h3 style="margin:4px 0">Prepare a production-ready generation brief</h3>
 <p class="muted" style="font-size:11px">Builds a provider-neutral image brief from the selected creative direction and confirmed product context. Male fashion model is the default throughout Nexum. Nothing is sent externally from this local preparation step.</p>
@@ -1473,7 +1520,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 </script>
 
 
-<div class="panel" id="v57-generation-engine" style="margin:12px 0;border-color:#6ECBF5">
+<div class="panel" id="v57-generation-engine" style="margin:12px 0;border-color:#6ECBF5" data-v66-workspace="creative-studio" hidden>
  <div class="smalltitle">NEXUM INTELLIGENCE · REFERENCE IMAGE & PRODUCT FIDELITY</div>
  <h3 style="margin:4px 0">Connect the brief to a real image provider</h3>
  <p class="muted" style="font-size:11px">Role-aware product and style reference handoff, live job status and review gates. One adult male fashion model remains the default. No provider is activated automatically.</p>
@@ -1514,7 +1561,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 </script>
 
 
-<div class="panel" id="v60-fidelity-review" style="margin:14px 0;border-color:#6ECBF5;background:linear-gradient(145deg,#11172a,#101020)">
+<div class="panel" id="v60-fidelity-review" style="margin:14px 0;border-color:#6ECBF5;background:linear-gradient(145deg,#11172a,#101020)" data-v66-workspace="creative-studio" hidden>
  <div class="smalltitle">NEXUM INTELLIGENCE · PRODUCT FIDELITY REVIEW & CREATIVE REVISION INTELLIGENCE</div>
  <h2>Review the generated result against the real product</h2>
  <p class="muted" style="font-size:11px">Compare the generated draft with the selected Product identity reference. This is a human-led review; the checklist does not claim automatic visual detection. A pass is recorded only when every required check is confirmed.</p>
@@ -1623,7 +1670,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 });
 
 </script>
-<div class="panel" id="v61-version-control" style="margin:14px 0;border-color:#C252E1;background:linear-gradient(145deg,#17142b,#101020)">
+<div class="panel" id="v61-version-control" style="margin:14px 0;border-color:#C252E1;background:linear-gradient(145deg,#17142b,#101020)" data-v66-workspace="asset-library" hidden>
  <div class="smalltitle">NEXUM · CAMPAIGN ASSET DELIVERY & APPROVAL INTELLIGENCE</div>
  <h2>Keep every creative version traceable</h2>
  <p class="muted" style="font-size:11px">Create a new version for every revision. Previous versions remain unchanged. Approval is recorded only against the exact image that received a V60 Pass for this same brand, product and campaign. Approval does not publish or transmit the asset.</p>
@@ -1661,7 +1708,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 
 
 <script src="v62-delivery-core.js"></script>
-<div class="panel" id="v62-campaign-delivery" style="margin:14px 0;border-color:#6ECBF5;background:linear-gradient(145deg,#111b31,#101020)">
+<div class="panel" id="v62-campaign-delivery" style="margin:14px 0;border-color:#6ECBF5;background:linear-gradient(145deg,#111b31,#101020)" data-v66-workspace="asset-library" hidden>
  <div class="smalltitle">NEXUM INTELLIGENCE · CAMPAIGN ASSET LIBRARY & DELIVERY INTELLIGENCE</div>
  <h2>Organise approved creative for each platform</h2>
  <p class="muted" style="font-size:11px">Only V61 Approved versions can be added. Each entry keeps its source version, platform format and delivery notes. This creates a local delivery manifest; it does not resize media or publish anything.</p>
@@ -1740,7 +1787,7 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 
 
 <script src="v63-readiness-core.js"></script>
-<div class="panel" id="v63-campaign-readiness" style="margin:14px 0;border-color:#C252E1;background:linear-gradient(145deg,#171329,#101020)">
+<div class="panel" id="v63-campaign-readiness" style="margin:14px 0;border-color:#C252E1;background:linear-gradient(145deg,#171329,#101020)" data-v66-workspace="campaigns" hidden>
  <div class="smalltitle">UNIFIED CREATIVE INTELLIGENCE INTELLIGENCE & MULTI-PLATFORM QA</div>
  <h2>Check campaign delivery readiness</h2>
  <p class="muted" style="font-size:11px">Audit the active campaign against selected platforms. Nexum checks saved asset records, current V61 approval status and format metadata. It does not inspect image pixels, contact platforms or publish content.</p>
