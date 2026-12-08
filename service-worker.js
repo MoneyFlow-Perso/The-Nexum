@@ -1,4 +1,4 @@
-const CACHE_NAME = "the-nexum-v64-pages-v1";
+const CACHE_NAME = "the-nexum-v65-pages-v1";
 const APP_SHELL = [
   "./",
   "./index.html",
