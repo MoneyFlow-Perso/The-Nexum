@@ -47,7 +47,19 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 @media(max-width:820px){.atelier-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:420px){.atelier-launch-grid{grid-template-columns:1fr 1fr}.atelier-action{min-height:145px;padding:10px}.atelier-action strong{font-size:13px}}
 
-</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#080914"><script>window.NEXUM_STATIC_DEPLOYMENT=true;</script></head><body>
+</style><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#080914"><script>window.NEXUM_STATIC_DEPLOYMENT=true;</script>
+<style id="v67-home-simplification">
+.home-v67-intro,.home-v67-overview{margin-bottom:12px}
+.home-v67-advanced{border:1px solid #34364b;border-radius:14px;background:#101321;margin:12px 0 20px;padding:14px}
+.home-v67-advanced>summary{cursor:pointer;list-style:none;display:flex;flex-direction:column;gap:5px}
+.home-v67-advanced>summary::-webkit-details-marker{display:none}
+.home-v67-advanced>summary:after{content:'＋ Open advanced tools';color:#6ECBF5;font-size:12px;margin-top:5px}
+.home-v67-advanced[open]>summary:after{content:'－ Close advanced tools'}
+.home-v67-advanced-content{padding-top:14px}
+.home-v67-advanced-content>.panel:first-child{margin-top:0}
+@media(max-width:680px){.home-v67-advanced{padding:12px}.home-v67-advanced-content .layout{display:block}.home-v67-advanced-content .layout>aside{margin-top:12px}}
+</style>
+</head><body>
 <header><div class="brand">THE <span>NEXUM</span></div><div class="topright"><span class="status">UNIFIED CREATIVE INTELLIGENCE</span></div></header><div id="deployment-notice" role="status" style="margin:12px auto 0;max-width:1240px;padding:10px 14px;border:1px solid #806a3f;border-radius:10px;background:#241e18;color:#f2d9a8;font-size:12px">
 <strong>GitHub Pages mode:</strong> Local creative planning, context, reviews, version history, campaign assets and readiness checks are available in this browser. Live AI chat, Gemini image generation and server-backed services need a separate backend and are currently unavailable. Your work is stored on this device.
 </div>
@@ -72,6 +84,37 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 </nav>
 
 <section class="section active" id="command" data-workspace="home">
+<div class="home-v67-intro panel" style="border-color:#C252E1;background:linear-gradient(135deg,#17162f,#101426 65%,#1d1630)">
+ <div class="smalltitle">THE NEXUM · HOME</div>
+ <h2 style="font-size:clamp(22px,3vw,30px);margin:5px 0 8px">What would you like to create today?</h2>
+ <p class="muted" style="margin:0 0 14px">Start with one brief. Nexum carries relevant brand, product and campaign context into the connected creative workflow.</p>
+ <div class="toolbar" style="margin:0;flex-wrap:wrap">
+  <button class="primary" type="button" data-home-action="ask">Ask Nexum</button>
+  <button type="button" data-goto="creative-studio">Open Creative Studio</button>
+  <button type="button" data-goto="brand-hub">Set up Brand Hub</button>
+ </div>
+</div>
+<div class="home-v67-overview panel">
+ <div class="smalltitle">YOUR WORKSPACE</div>
+ <div class="summarygrid">
+  <div class="metric"><b id="v67HomeBrand">Not selected</b><span>Active brand</span></div>
+  <div class="metric"><b id="v67HomeProduct">Not selected</b><span>Active product</span></div>
+  <div class="metric"><b id="v67HomeRefs">—</b><span>Shared references</span></div>
+ </div>
+ <p class="note" style="margin-bottom:0">Your existing intelligence, Auto-Fill, memory, quality checks and approval safeguards remain available in the expanded workspace tools below.</p>
+</div>
+<div class="home-v67-overview panel">
+ <div class="smalltitle">QUICK START</div>
+ <div class="atelier-grid" style="margin-top:8px">
+  <button class="atelier-action" type="button" data-goto="creative-studio"><span class="atelier-kicker">01 · IMAGE CREATION</span><strong>Visual Atelier</strong><span>Fashion imagery and campaign visuals.</span></button>
+  <button class="atelier-action" type="button" data-goto="creative-studio"><span class="atelier-kicker">02 · MOTION CREATION</span><strong>Motion Atelier</strong><span>Fashion films and motion concepts.</span></button>
+  <button class="atelier-action" type="button" data-goto="creative-studio"><span class="atelier-kicker">03 · SOCIAL STORYTELLING</span><strong>Social Atelier</strong><span>Platform-native content and narratives.</span></button>
+  <button class="atelier-action" type="button" data-goto="campaigns"><span class="atelier-kicker">04 · CAMPAIGN STRATEGY</span><strong>Campaign Architect</strong><span>Campaign planning and creative direction.</span></button>
+ </div>
+</div>
+<details class="home-v67-advanced">
+ <summary><strong>Advanced intelligence &amp; workflow tools</strong><span class="muted">All original capabilities remain available here.</span></summary>
+ <div class="home-v67-advanced-content">
 <div class="panel" id="master-orchestrator" style="margin-bottom:12px;border-color:#C252E1;background:linear-gradient(135deg,#17162f,#101426 65%,#1d1630)">
 <div class="smalltitle">MASTER V51.1 · COORDINATED CREATIVE INTELLIGENCE</div>
 <div class="row" style="align-items:center;justify-content:space-between;gap:10px"><div><h2 style="margin:0 0 4px">One command. One connected intelligence flow.</h2><p class="muted" style="font-size:11px;margin:0">Coordinates context routing, Auto-Fill, next-best actions and the quality gate—without creating, approving or publishing anything on its own.</p></div><button class="primary" id="runMasterOrchestrator">Run Master Intelligence</button></div>
@@ -155,7 +198,9 @@ button{border:1px solid #4a5277;background:#1a203b;color:var(--text);border-radi
 </div><aside class="stack">
 <div class="panel"><h2>Smart Auto-Fill</h2><p class="muted" style="font-size:11px;margin-top:0">One shared engine routes relevant confirmed context into each workspace. It fills empty fields only; your edits and approved content stay untouched.</p><div class="checklist"><label class="check"><input type="checkbox" id="autofillBrand" checked> Brand and product identity</label><label class="check"><input type="checkbox" id="autofillCampaign" checked> Campaign objective and message</label><label class="check"><input type="checkbox" id="autofillRefs" checked> Shared reference files and roles</label><label class="check"><input type="checkbox" id="autofillStyle" checked> Brand visual direction and restrictions</label></div><div class="toolbar"><button class="primary" id="fillBoth">Run Master Auto-Fill</button></div><div class="note">Unknown details stay marked “Needs Input”. You can change any field after filling.</div></div><div class="panel"><h2>Cross-Studio Memory Recall</h2><div class="muted" style="font-size:11px">Relevant saved campaigns, preferences and decisions appear here based on your current brand and product context.</div><div id="crossMemoryRecall" class="stack" style="margin-top:9px"><div class="muted">Loading relevant memory…</div></div></div>
 <div class="panel"><h2>Creative workflow</h2><div class="card"><b style="font-size:11px">1. Define context</b><div class="note">Brand, product, facts, campaign and references.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">2. Prepare direction</b><div class="note">Clarify goal, creative route and output.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">3. Build in studios</b><div class="note">Auto-fill image or video settings.</div></div><div class="card" style="margin-top:7px"><b style="font-size:11px">4. Review and approve</b><div class="note">Check fidelity before saving or publishing.</div></div></div>
-</aside></div></section>
+</aside></div></div>
+</details>
+</section>
 
 <section class="section" id="context" data-workspace="brand-hub"><div class="layout"><div class="stack">
 <div class="panel"><h2>Shared brand and product context</h2><div class="row"><div class="field"><label for="brand">BRAND NAME</label><input id="brand" placeholder="e.g. UmBrage"></div><div class="field"><label for="product">PRODUCT NAME</label><input id="product" placeholder="e.g. Signature jacket"></div></div>
@@ -1876,5 +1921,16 @@ renderChecks();renderStages();refreshCampaigns();refreshBrands();refreshWorkflow
 </script>
 <script>
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js',{scope:'./'}).catch(()=>{}));}
+</script>
+
+<script id="v67-home-behavior">
+document.addEventListener('DOMContentLoaded',function(){
+ const brand=document.getElementById('brand'),product=document.getElementById('product'),refs=document.getElementById('refMetric');
+ const b=document.getElementById('v67HomeBrand'),p=document.getElementById('v67HomeProduct'),r=document.getElementById('v67HomeRefs');
+ function sync(){if(b)b.textContent=brand&&brand.value.trim()||'Not selected';if(p)p.textContent=product&&product.value.trim()||'Not selected';if(r)r.textContent=refs&&refs.textContent||'—';}
+ [brand,product].forEach(el=>{if(el)el.addEventListener('input',sync)});sync();
+ const ask=document.querySelector('[data-home-action="ask"]');
+ if(ask)ask.addEventListener('click',function(){const panel=document.getElementById('aiConversationPanel');const disclosure=document.querySelector('.home-v67-advanced');if(disclosure)disclosure.open=true;if(panel)panel.scrollIntoView({behavior:'smooth',block:'start'});});
+});
 </script>
 </body></html>
