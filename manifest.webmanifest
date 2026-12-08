@@ -1,7 +1,7 @@
 {
   "name": "The Nexum \u2014 An UmBrage Creation",
   "short_name": "The Nexum",
-  "description": "Fashion creative workspace and social growth hub",
+  "description": "Universal fashion creative workspace and social growth hub",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
